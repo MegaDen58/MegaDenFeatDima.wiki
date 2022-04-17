@@ -24,12 +24,12 @@ Welcome to the MegaDenFeatDima wiki!
 
 ****
 Пожертвования.
-QIWI: +79603213543
-VTB: 2200240762722771
-BTC: 3EetTk9cA3TjgxWnghfNL56zyjMmdEVVfh
-ETH (ERC-20): 0xf004dF30b8C9956426E4B839c20C7D6082Be8CCb
-BNB (BEP-2): bnb1jzdy3vy3h0ux0j7qqcutfnsjm2xnsa5mru7gtj 
-TRX: TRHYxUFDQEH2JiTvdfshiVp6kNei6H5WXi
-SOL: Cy2DhWbssYj4guQz8Dt8dMBuhsDcaq8VNqMumKjSAM1c
-Trade steam: https://steamcommunity.com/tradeoffer/new/?partner=1248758943&token=2BFqLufs
+* QIWI: +79603213543
+* VTB: 2200240762722771
+* BTC: 3EetTk9cA3TjgxWnghfNL56zyjMmdEVVfh
+* ETH (ERC-20): 0xf004dF30b8C9956426E4B839c20C7D6082Be8CCb
+* BNB (BEP-2): bnb1jzdy3vy3h0ux0j7qqcutfnsjm2xnsa5mru7gtj 
+* TRX: TRHYxUFDQEH2JiTvdfshiVp6kNei6H5WXi
+* SOL: Cy2DhWbssYj4guQz8Dt8dMBuhsDcaq8VNqMumKjSAM1c
+* Trade steam: https://steamcommunity.com/tradeoffer/new/?partner=1248758943&token=2BFqLufs
 
