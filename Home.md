@@ -10,7 +10,8 @@ Welcome to the MegaDenFeatDima wiki!
 ![n7-Y1Gcn7IzI](https://user-images.githubusercontent.com/96517069/163729080-fd92f253-327c-4905-9220-893c758ad7ea.jpg)
 
 ****
-При нажатии на кнопку "Читать", пользователь видет все темы, информацию о которых о может прочитать, нажав на них. ![n7-Yqw1Gcn7IzI](https://user-images.githubusercontent.com/96517069/163729306-a68d2c65-59b1-48ce-ad8c-1caa8fda7ff1.png)
+При нажатии на кнопку "Читать", пользователь видет все темы, информацию о которых о может прочитать, нажав на них. 
+![n7-Yqw1Gcn7IzI](https://user-images.githubusercontent.com/96517069/163729306-a68d2c65-59b1-48ce-ad8c-1caa8fda7ff1.png)
 
 ****
 
