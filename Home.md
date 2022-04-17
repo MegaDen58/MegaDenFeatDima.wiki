@@ -15,5 +15,21 @@ Welcome to the MegaDenFeatDima wiki!
 
 ****
 
-Пример
+Пример финальных окон.
+![3](https://user-images.githubusercontent.com/96517069/163729528-8b95fe46-7043-43dd-830e-48b1ba752d75.png)
+![4](https://user-images.githubusercontent.com/96517069/163729529-6f19c5ee-c14a-4270-92a4-98fa9e09e074.jpg)
+![5](https://user-images.githubusercontent.com/96517069/163729531-6a3aff27-6f7f-4a23-8af0-fd068641e3f1.png)
+![1](https://user-images.githubusercontent.com/96517069/163729532-dcedf721-59b0-4ccb-b490-5ba32f9c1458.png)
+![2](https://user-images.githubusercontent.com/96517069/163729533-bc9e5075-7533-4af6-90bc-c08de2bc1912.png)
+
+****
+Пожертвования.
+QIWI: +79603213543
+VTB: 2200240762722771
+BTC: 3EetTk9cA3TjgxWnghfNL56zyjMmdEVVfh
+ETH (ERC-20): 0xf004dF30b8C9956426E4B839c20C7D6082Be8CCb
+BNB (BEP-2): bnb1jzdy3vy3h0ux0j7qqcutfnsjm2xnsa5mru7gtj 
+TRX: TRHYxUFDQEH2JiTvdfshiVp6kNei6H5WXi
+SOL: Cy2DhWbssYj4guQz8Dt8dMBuhsDcaq8VNqMumKjSAM1c
+Trade steam: https://steamcommunity.com/tradeoffer/new/?partner=1248758943&token=2BFqLufs
 
